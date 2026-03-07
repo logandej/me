@@ -26,7 +26,7 @@ images:
   - /assets/images/elysion/10.png
 videos:
   - https://www.youtube.com/watch?v=NF80mCJVykE
-projectVideoUrl :  /assets/videos/elysion1.mp4
+projectVideoUrl :  /assets/videos/alchifumie.mp4
 credits:
   - "Logan DE JESUS — Développeur, Game Designer, Level Designer"
 
